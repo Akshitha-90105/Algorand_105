@@ -1,0 +1,22 @@
+# Algorand Certificate Verification System
+
+## Project Overview
+This project is a blockchain-based certificate verification system built using Algorand. It allows institutions to issue digital certificates securely and enables users to verify them instantly.
+
+## Features
+- Secure certificate storage
+- Fast certificate verification
+- Tamper-proof blockchain records
+- User-friendly interface
+
+## Technologies Used
+- Algorand
+- Python
+- Flask
+- HTML/CSS
+- GitHub
+
+## Future Scope
+- Add login authentication
+- Create a dashboard for institutions
+- Generate QR codes for certificates
